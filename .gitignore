@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Flutter generated
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Environment/secrets
+.env
+.env.*
+!*.env.example
+backend/env.yaml
+
+# IDE/editor
+.vscode/
+.vs/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Firebase/Cloud caches
+.firebase/
+
+# Local uploads
+uploads/
+backend/uploads/

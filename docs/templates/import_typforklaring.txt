@@ -1,0 +1,19 @@
+Godkända typvärden i fordonsimport:
+- lastbil
+- släp
+- maskin
+- personbil
+- lastväxlarflak
+- redskap
+
+Exempel på redskap:
+- sopskopa
+- vikplog
+- pallgafflar
+- skopa
+- snöblad
+- sandspridare
+
+Fältlogik:
+- kilometer används bara för lastbil och personbil
+- drifttimmar används bara för maskin

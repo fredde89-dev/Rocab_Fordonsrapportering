@@ -1,0 +1,31 @@
+name: mobile_app_full
+description: Fordonsrapportering app
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  image_picker: ^1.1.2
+  shared_preferences: ^2.4.1
+  file_picker: ^11.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/branding/logo_rocab.png
+    - assets/branding/logo_rocab_poster.png
+    - assets/branding/logo_rocab_poster_v6.png
